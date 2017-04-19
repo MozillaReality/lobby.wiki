@@ -35,6 +35,6 @@
   * Publishing WebVR app to Itch.io
   * Itch.io WebVR code jams (for active WebVR Community involvement)
   * Building an app with LÖVR <small>([`emscripten`](https://github.com/bjornbytes/lovr/tree/emscripten) branch in active development)</small>
-  * Mini guide for creating Meditative/Chill experiences <small>(can be social; just not games per se)</small>
-  * Mini guide for cranking out A-Frame habitat mini-games
+  * Creating Meditative/Chill experiences <small>(can be social; just not games per se)</small>
+  * How to crank out Habitat mini-games with A-Frame
     * <small>ideas: [Loops](https://mozvr.com/loops/)</small>
