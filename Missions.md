@@ -16,7 +16,7 @@
 * `habitats` folder of mini-habitats
   * <small>(e.g., `habitats/skyislandsvr/`, `habitats/drawvr/`)</small>
 * 2D cross-nav launcher
-* Desktop runtime: [qbrt](https://github.com/mozilla/qbrt)
+* Desktop runtime: **[qbrt](https://github.com/mozilla/qbrt)** (vanilla)
 
 ## [Agent](https://github.com/webvrrocks/webvr-agent)
 
