@@ -32,9 +32,9 @@
     * <small>Works as inline video on iOS, bypassing WebGL, responsive cross-device, cross-browser</small>
     * <small>à la https://github.com/cvan/webvr360#webvr-360</small>
     * <small>à la http://tympanus.net/codrops/2016/01/12/cinema-seat-preview-experiment/</small>
-* Mini guide for deploying to Itch.io
-* Links to Itch.io code jams (Community)
-* Mini guide for LÖVR development
-* Mini guide for creating Meditative/Chill experiences (can be social; just not games per se)
-* Mini guide for cranking out A-Frame habitat mini-games
-
+  * Publishing WebVR app to Itch.io
+  * Itch.io WebVR code jams (for active WebVR Community involvement)
+  * Building an app with LÖVR <small>([`emscripten`](https://github.com/bjornbytes/lovr/tree/emscripten) branch in active development)</small>
+  * Mini guide for creating Meditative/Chill experiences <small>(can be social; just not games per se)</small>
+  * Mini guide for cranking out A-Frame habitat mini-games
+    * <small>ideas: [Loops](https://mozvr.com/loops/)</small>
