@@ -14,6 +14,7 @@
 ## [Lobby](https://github.com/webvrrocks/webvr-lobby)
 
 * `habitats` folder of mini-habitats
+  * <small>(e.g., `habitats/skyislandsvr/`, `habitats/drawvr/`)</small>
 * 2D cross-nav launcher
 * Desktop runtime: [qbrt](https://github.com/mozilla/qbrt)
 
