@@ -11,13 +11,13 @@
 
 <hr>
 
-## Lobby
+## [Lobby](https://github.com/webvrrocks/webvr-lobby)
 
 * `habitats` folder of mini-habitats
 * 2D cross-nav launcher
 * Desktop runtime: [qbrt](https://github.com/mozilla/qbrt)
 
-## Agent
+## [Agent](https://github.com/webvrrocks/webvr-agent)
 
 * Reports <small>(JSON filterable by fields)</small>
 * Manifests <small>(JSON filterable by fields)</small>
@@ -25,7 +25,7 @@
 * Sending to devices <small>(LAN, email, SMS, Twitter/Facebook/Tumblr/Pinterest share)</small>
 * Controls for launching different experiences <small>(like a tuning dial on analog TV or radio)</small>
 
-## WebVR Rocks
+## [WebVR Rocks](https://webvr.rocks/)
 
 * LEGO-style mini guides
   * 2D -> 360° cinema theatre: YouTube, MP4 video URLs into `.zip` A-Frame project
