@@ -1,0 +1,40 @@
+# Mantra
+
+![](https://cloud.githubusercontent.com/assets/203725/25147221/a951fe32-242b-11e7-9784-fcc94be1a40f.png) ![](https://cloud.githubusercontent.com/assets/203725/25147220/a94c8f2e-242b-11e7-845f-b9f3231eeb91.png)
+
+<hr>
+
+### Other updates
+
+* https://wiki.mozilla.org/Vr/Standalone_Browser
+* https://headwayapp.co/mozilla-vr-updates
+
+<hr>
+
+## Lobby
+
+* `habitats` folder of mini-habitats
+* 2D cross-nav launcher
+* Desktop runtime: [qbrt](https://github.com/mozilla/qbrt)
+
+## Agent
+
+* Reports <small>(JSON filterable by fields)</small>
+* Manifests <small>(JSON filterable by fields)</small>
+    * DDG <small>(`!vr skyislands`, `!vr toothbrush`)</small>
+* Sending to devices <small>(LAN, email, SMS, Twitter/Facebook/Tumblr/Pinterest share)</small>
+* Controls for launching different experiences <small>(like a tuning dial on analog TV or radio)</small>
+
+## WebVR Rocks
+
+* LEGO-style mini guides
+  * 2D -> 360° cinema theatre: YouTube, MP4 video URLs into `.zip` A-Frame project
+    * <small>Works as inline video on iOS, bypassing WebGL, responsive cross-device, cross-browser</small>
+    * <small>à la https://github.com/cvan/webvr360#webvr-360</small>
+    * <small>à la http://tympanus.net/codrops/2016/01/12/cinema-seat-preview-experiment/</small>
+* Mini guide for deploying to Itch.io
+* Links to Itch.io code jams (Community)
+* Mini guide for LÖVR development
+* Mini guide for creating Meditative/Chill experiences (can be social; just not games per se)
+* Mini guide for cranking out A-Frame habitat mini-games
+
